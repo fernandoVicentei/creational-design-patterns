@@ -1,16 +1,27 @@
+package singleton;
+
 public class Main {
 
     public static void main(String[] args) {
 
-        AppConfig config1 = new AppConfig();
-        AppConfig config2 = new AppConfig();
-        AppConfig config3 = new AppConfig();
+        Runnable task = () -> {
+            AppConfig config = AppConfig.getInstance();
 
-        config1.showConfiguration();
-        config2.showConfiguration();
-        config3.showConfiguration();
+            System.out.println(
+                Thread.currentThread().getName()
+                + " -> "
+                + config.hashCode()
+            );
+        };
 
-        System.out.println(config1 == config2);
-        System.out.println(config2 == config3);
+        Thread thread1 = new Thread(task, "Thread-1");
+        Thread thread2 = new Thread(task, "Thread-2");
+        Thread thread3 = new Thread(task, "Thread-3");
+        Thread thread4 = new Thread(task, "Thread-4");
+
+        thread1.start();
+        thread2.start();
+        thread3.start();
+        thread4.start();
     }
 }
