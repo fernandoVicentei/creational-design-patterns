@@ -1,0 +1,5 @@
+# Created at 2026-12-23T23:37:42.180
+Boot Manifest-JAR contains absolute paths in classpath 'D:\La Salle Projects\projects homework\design-software\apply-creational-patterns-designs\refactor-apply-builder-pattern\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
