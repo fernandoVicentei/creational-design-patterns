@@ -28,6 +28,21 @@ Simplifies the creation of complex objects by separating the construction proces
 - Method Chaining.
 - Default values.
 
+### 3. Factory Method
+
+Defines an interface for creating objects, allowing subclasses to determine which concrete class to instantiate.
+
+**Key concepts:**
+- Abstract classes and methods.
+- Interfaces and polymorphism.
+- Inheritance and method overriding.
+- Factory Method.
+- Dependency Injection.
+- Loose coupling.
+- Open/Closed Principle (OCP).
+
+**Practice:** Implementation of a notification system supporting Email, SMS, and WhatsApp channels through concrete notification factories.
+
 ## Project Structure
 
 ```text
@@ -42,6 +57,11 @@ creational-patterns/
 │       ├── main/
 │       └── test/
 │
+├── refactor-apply-factory-method-pattern/
+│   └── src/
+│       ├── main/
+│       └── test/
+│
 └── README.md
 ```
 
@@ -50,6 +70,7 @@ creational-patterns/
 - Java 25
 - Maven
 - JUnit 5
+- Mockito
 
 ## Objective
 
